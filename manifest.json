@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "appName": "穩步 10",
-  "appVersion": "0.4.1",
+  "appVersion": "0.4.2",
   "minAndroid": "7.0",
-  "fileName": "steady-ten-0.4.1.apk",
-  "size": 6887399,
-  "sha256": "0bc74fd73b1d7bae0d9a0f4e0d3fe59646208191993eaf1f67f6b40987a2e062",
-  "encryptedFile": "steady-ten-0.4.1.apk.enc",
-  "encryptedSize": 6887415,
+  "fileName": "steady-ten-0.4.2.apk",
+  "size": 6908172,
+  "sha256": "79c9f349be9c76e39597b3b48511074b6a47de26bd45ce68b81e837e543e279e",
+  "encryptedFile": "steady-ten-0.4.2.apk.enc",
+  "encryptedSize": 6908188,
   "encryption": {
     "algorithm": "AES-256-GCM",
     "kdf": "PBKDF2-HMAC-SHA256",
     "iterations": 310000,
-    "salt": "FximowjMB0KAnl6YJAgzBA",
-    "iv": "Gafl4xaGTZB_ols-",
+    "salt": "iHAxDhFIhviCJTvaVzGXmw",
+    "iv": "lhFV6UavDVmt_swJ",
     "tagLength": 128
   }
 }
